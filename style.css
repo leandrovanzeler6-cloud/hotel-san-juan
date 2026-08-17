@@ -1,0 +1,166 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  line-height:1.6;
+}
+
+header{
+  background:#003366;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+.hero{
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("./imagem/fachada.png");
+
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    text-align:center;
+}
+.hero h2{
+  font-size:2.5rem;
+  margin-bottom:15px;
+  text-shadow:2px 2px 5px black;
+}
+
+.hero p{
+  font-size:1.2rem;
+  text-shadow:2px 2px 5px black;
+}
+
+.hero p{
+  text-shadow:2px 2px 5px black;
+  font-size:1.2rem;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  background:#28a745;
+  color:white;
+  padding:12px 24px;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+section img{
+  width:100%;
+  max-width:700px;
+  border-radius:10px;
+  margin:20px auto;
+  display:block;
+}
+
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.card{
+  background:#f4f4f4;
+  padding:20px;
+  border-radius:10px;
+  width:220px;
+}
+
+.whatsapp{
+  display:inline-block;
+  background:#25D366;
+  color:white;
+  padding:15px 25px;
+  border-radius:6px;
+  text-decoration:none;
+  margin-top:20px;
+}
+
+footer{
+  background:#003366;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* Responsividade */
+@media (max-width:768px){
+
+  header{
+    flex-direction:column;
+  }
+
+  nav{
+    margin-top:15px;
+  }
+
+  nav a{
+    display:block;
+    margin:10px 0;
+  }
+
+  .hero h2{
+    font-size:1.8rem;
+  }
+}
+
+.quartos-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.quarto-card{
+    width:350px;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.quarto-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.quarto-card h3{
+    margin:15px 0;
+}
+
+.quarto-card p{
+    padding:0 15px 20px;
+}
